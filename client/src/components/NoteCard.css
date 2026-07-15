@@ -1,0 +1,201 @@
+.note-card {
+
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.95),
+        rgba(255,225,180,.35)
+    );
+
+
+    border-radius:24px;
+
+    padding:24px;
+
+
+    width:100%;
+
+
+    min-height:220px;
+
+
+    box-shadow:
+    0 10px 30px rgba(120,100,150,.12);
+
+
+    border:1px solid rgba(255,255,255,.5);
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+
+    transition:.4s ease;
+
+
+    animation:cardShow .5s ease;
+
+}
+
+
+
+@keyframes cardShow {
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+.note-card:hover {
+
+
+    transform:
+    translateY(-8px)
+    rotate(1deg);
+
+
+    box-shadow:
+    0 20px 45px rgba(120,100,150,.25);
+
+}
+
+
+
+
+.note-card-header {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.note-card-header h3 {
+
+    font-size:20px;
+
+    color:#5b5268;
+
+}
+
+
+
+.note-actions {
+
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+
+
+.note-actions button {
+
+
+    background:#daf2d4;
+
+    border:none;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    padding:8px;
+
+    border-radius:50%;
+
+    transition:.3s;
+
+}
+
+
+
+.edit-btn:hover {
+
+    background:#bbc6ee;
+
+    transform:scale(1.15);
+
+}
+
+
+
+.delete-btn:hover {
+
+    background:#ffd2d0;
+
+    transform:scale(1.15);
+
+}
+
+
+
+.note-content {
+
+    color:#625d70;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+
+
+.note-footer {
+
+    border-top:
+    1px dashed #dfc9f2;
+
+    padding-top:15px;
+
+}
+
+
+
+.note-date {
+
+    color:#988ca8;
+
+}
+
+
+
+.tag {
+
+
+    background:#dfc9f2;
+
+    color:#66548a;
+
+    padding:5px 14px;
+
+    border-radius:20px;
+
+}

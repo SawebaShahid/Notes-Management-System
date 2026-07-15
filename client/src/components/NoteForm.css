@@ -1,0 +1,174 @@
+.note-form-container {
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffffff,
+        #daf2d4
+    );
+
+    border-radius:25px;
+
+    padding:30px;
+
+    width:100%;
+
+    box-shadow:
+    0 15px 40px rgba(120,100,150,.15);
+
+    animation:fadeForm .6s ease;
+
+}
+
+
+
+@keyframes fadeForm {
+
+    from{
+        opacity:0;
+        transform:scale(.95);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+
+.note-form h3 {
+
+    color:#5b5268;
+
+    font-size:24px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+/* Form fields alignment */
+
+.form-input,
+.form-textarea {
+
+
+    width:100%;
+
+    background:#fff;
+
+    border:2px solid #dfc9f2;
+
+    border-radius:16px;
+
+    padding:14px 18px;
+
+    font-size:16px;
+
+    outline:none;
+
+    margin-bottom:18px;
+
+}
+
+
+
+.form-textarea {
+
+    min-height:140px;
+
+    resize:none;
+
+}
+
+
+
+
+.form-input:focus,
+.form-textarea:focus {
+
+    border-color:#bbc6ee;
+
+    box-shadow:
+    0 0 15px rgba(187,198,238,.5);
+
+}
+
+
+
+
+.form-buttons {
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:10px;
+
+}
+
+
+
+
+.submit-btn {
+
+
+    background:
+    linear-gradient(
+        135deg,
+        #bbc6ee,
+        #dfc9f2
+    );
+
+
+    color:#4a4458;
+
+    border:none;
+
+    border-radius:30px;
+
+    padding:14px 35px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+
+
+.submit-btn:hover {
+
+    transform:translateY(-4px);
+
+}
+
+
+
+.cancel-btn {
+
+    background:#ffd2d0;
+
+    color:#6b4050;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}
+
+
+
+.cancel-btn:hover {
+
+    transform:scale(1.05);
+
+}
